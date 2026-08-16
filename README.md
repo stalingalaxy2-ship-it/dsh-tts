@@ -45,7 +45,7 @@
 
 ```bash
 # 1. 克隆本仓库
-git clone https://github.com/<你的用户名>/dsh-tts.git
+git clone https://github.com/stalingalaxy2-ship-it/dsh-tts.git
 cd dsh-tts
 
 # 2. 安装到你的 web 配置（用绝对路径）

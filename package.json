@@ -36,5 +36,13 @@
       "platform": "web"
     }
   },
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stalingalaxy2-ship-it/dsh-tts.git"
+  },
+  "homepage": "https://github.com/stalingalaxy2-ship-it/dsh-tts#readme",
+  "bugs": {
+    "url": "https://github.com/stalingalaxy2-ship-it/dsh-tts/issues"
+  }
 }
