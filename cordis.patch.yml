@@ -1,0 +1,8 @@
+# dsh-tts 语音播报插件：挂载朗读按钮（conversation.chat.assistant-actions）、
+# 自动朗读开关（conversation.input.left）与后端 tts 接口。
+# 合成请求经本地代理的 CONNECT 隧道访问 Edge-TTS，代理端口由 proxyPort 配置。
+- insert:
+    - id: dsh-tts
+      name: dsh-tts
+      config:
+        proxyPort: 7890

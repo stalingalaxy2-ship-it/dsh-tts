@@ -1,0 +1,40 @@
+{
+  "name": "dsh-tts",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness 语音播报插件：每条 AI 回复一键朗读 + 自动朗读开关，免费 Edge-TTS（晓晓）经本地代理隧道合成",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "plugin",
+    "tts",
+    "text-to-speech",
+    "edge-tts",
+    "voice",
+    "read-aloud",
+    "语音播报"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "tools/selftest.cjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "license": "MIT"
+}
